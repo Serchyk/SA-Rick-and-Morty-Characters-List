@@ -1,0 +1,60 @@
+name: rickandmortycharacterslistsa
+description: "Rick And Morty Characters List by Sergey Andreev"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management & DI
+  get: ^4.6.6
+
+  # Navigation
+  go_router: ^14.6.3
+
+  # Localization
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+
+  # Network
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+  dio: ^5.7.0
+  retrofit: ^4.7.3
+
+  # Utils
+  logger: ^2.4.0
+  shared_preferences: ^2.3.5
+
+  # UI
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  flutter_screenutil: ^5.9.3
+
+dev_dependencies:
+  analyzer: ^8.2.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: 2.9.0
+
+  # Localization
+  intl_utils: ^2.8.7
+
+  # Network
+  freezed: ^3.2.3
+  json_serializable: ^6.11.1
+  retrofit_generator: ^10.0.6
+
+flutter:
+  uses-material-design: true
+
+# Localization
+flutter_intl:
+  main_locale: ru
+  enabled: true

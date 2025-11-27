@@ -1,0 +1,43 @@
+{
+  "@@locale": "en",
+  "appName": "Rick and Morty: Characters List",
+
+  "charactersScreenTitle": "Rick and Morty",
+  "charactersScreenLoadingCharacters": "Loading characters...",
+  "charactersScreenFailedToLoad": "Failed to load characters",
+  "charactersScreenNoCharactersFound": "No characters found",
+  "charactersScreenTryChangingSearch": "Try changing search parameters",
+  "charactersScreenAllCharactersLoaded": "All characters loaded",
+  "charactersScreenLoading": "Loading...",
+
+  "favoriteScreenTitle": "Favorites",
+  "favoriteScreenLoadingFavorites": "Loading favorites...",
+  "favoriteScreenFailedToLoadFavorites": "Failed to load favorites",
+  "favoriteScreenNoFavorites": "No favorite characters",
+  "favoriteScreenAddFavoritesHint": "Add characters to favorites\nby clicking on the star",
+  "failedToUpdateFavorites": "Failed to update favorites",
+  "failedToRemoveFromFavorites": "Failed to remove from favorites",
+
+  "sortTypeNameAsc": "By name (A-Z)",
+  "sortTypeNameDesc": "By name (Z-A)",
+  "sortTypeDateAddedNewest": "Newest first",
+  "sortTypeDateAddedOldest": "Oldest first",
+  "sortTypeStatus": "By status",
+
+  "commonTryAgain": "Try again",
+  "commonLoadingError": "Loading error",
+  "commonLoading": "Loading...",
+  "commonSort": "Sort",
+  "commonAllLoaded": "All loaded",
+  "commonError": "Error",
+
+  "characterStatusAlive": "Alive",
+  "characterStatusDead": "Dead",
+  "characterStatusUnknown": "Unknown",
+  "characterLoadError": "Load error",
+
+  "emptyStatesSearchEmptyTitle": "Nothing found",
+  "emptyStatesSearchEmptyMessage": "Try changing search query",
+  "emptyStatesFavoritesEmptyTitle": "No favorites",
+  "emptyStatesFavoritesEmptyMessage": "Add characters to favorites"
+}

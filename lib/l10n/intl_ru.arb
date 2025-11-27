@@ -1,0 +1,43 @@
+{
+  "@@locale": "ru_RU",
+  "appName": "Рик и Морти: Список персонажей",
+
+  "charactersScreenTitle": "Рик и Морти",
+  "charactersScreenLoadingCharacters": "Загрузка персонажей...",
+  "charactersScreenFailedToLoad": "Не удалось загрузить персонажей",
+  "charactersScreenNoCharactersFound": "Персонажи не найдены",
+  "charactersScreenTryChangingSearch": "Попробуйте изменить параметры поиска",
+  "charactersScreenAllCharactersLoaded": "Все персонажи загружены",
+  "charactersScreenLoading": "Загрузка...",
+
+  "favoriteScreenTitle": "Избранные",
+  "favoriteScreenLoadingFavorites": "Загрузка избранных...",
+  "favoriteScreenFailedToLoadFavorites": "Не удалось загрузить избранные",
+  "favoriteScreenNoFavorites": "Нет избранных персонажей",
+  "favoriteScreenAddFavoritesHint": "Добавляйте персонажей в избранное,\nнажимая на звездочку",
+  "failedToUpdateFavorites": "Не удалось обновить избранное",
+  "failedToRemoveFromFavorites": "Не удалось удалить из избранного",
+
+  "sortTypeNameAsc": "По имени (А-Я)",
+  "sortTypeNameDesc": "По имени (Я-А)",
+  "sortTypeDateAddedNewest": "Сначала новые",
+  "sortTypeDateAddedOldest": "Сначала старые",
+  "sortTypeStatus": "По статусу",
+
+  "commonTryAgain": "Попробовать снова",
+  "commonLoadingError": "Ошибка загрузки",
+  "commonLoading": "Загрузка...",
+  "commonSort": "Сортировка",
+  "commonAllLoaded": "Все загружено",
+  "commonError": "Ошибка",
+
+  "characterStatusAlive": "Жив",
+  "characterStatusDead": "Мёртв",
+  "characterStatusUnknown": "Неизвестно",
+  "characterLoadError": "Ошибка загрузки",
+
+  "emptyStatesSearchEmptyTitle": "Ничего не найдено",
+  "emptyStatesSearchEmptyMessage": "Попробуйте изменить запрос поиска",
+  "emptyStatesFavoritesEmptyTitle": "Нет избранных",
+  "emptyStatesFavoritesEmptyMessage": "Добавляйте персонажей в избранное"
+}
