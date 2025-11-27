@@ -1,5 +1,4 @@
 
-```markdown
 # Rick and Morty Characters List
 
 <div align="center">
@@ -252,12 +251,16 @@ SA-Rick-and-Morty-Characters-List/
 
 Приложение использует кастомную цветовую палитру, вдохновленную вселенной Рика и Морти:
 
-| Цвет | HEX | Использование |
-|------|-----|---------------|
-| <div style="background:#00B5CC; width:20px; height:20px; border-radius:50%;"></div> | `#00B5CC` | Rick Blue - основной |
-| <div style="background:#FFD166; width:20px; height:20px; border-radius:50%;"></div> | `#FFD166` | Morty Yellow - акцентный |
-| <div style="background:#48BB78; width:20px; height:20px; border-radius:50%;"></div> | `#48BB78` | Portal Green - успех |
-| <div style="background:#ED64A6; width:20px; height:20px; border-radius:50%;"></div> | `#ED64A6` | Summer Pink - элементы UI |
+| Цвет | HEX | Название | Использование |
+|------|-----|----------|---------------|
+| 🔵 | `#00B5CC` | **Rick Blue** | Основной цвет, акценты, кнопки |
+| 🟡 | `#FFD166` | **Morty Yellow** | Вторичный цвет, избранное, акценты |
+| 🟢 | `#48BB78` | **Portal Green** | Статус "Alive", успешные действия |
+| 🟣 | `#805AD5` | **Space Purple** | Дополнительные элементы UI |
+| 🔴 | `#E53E3E` | **Beth Red** | Ошибки, статус "Dead" |
+| 🟠 | `#DD6B20` | **Jerry Orange** | Предупреждения, процесс загрузки |
+| 💖 | `#ED64A6` | **Summer Pink** | Декоративные элементы |
+| 🟩 | `#38A169` | **Alien Green** | Дополнительные статусы |
 
 ## 📱 Особенности реализации
 
